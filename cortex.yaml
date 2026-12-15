@@ -1,7 +1,7 @@
 openapi: 3.0.0
 info:
   title: Checkout Service
-  description: Manages shopping cart and checkout flow.
+  description: Manages shopping cart and checkout flow...
   x-cortex-apm:
     sentry:
       projects:
